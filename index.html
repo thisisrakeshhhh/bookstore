@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Welcome to The Bookstore</h1>
+    <p>Find your books here!</p>
+
+    <div id="book-list"></div>
+
+    <!-- Search -->
+    <form onsubmit="arraysearch(); return false;"><br>
+        <input type="text" placeholder="Search for books" id="search">
+        <button type="submit">Search</button>
+    </form>
+    <div id="result"></div>
+
+    <!-- Add books -->
+    <input type="text" id="bookName" placeholder="Book Name">
+    <button onclick="addBooks()">Add Books (push)</button>
+    <button onclick="addBooksToStart()">Add To Start (unshift)</button><br><br>
+
+    <!-- Remove books -->
+    <p>Remove books</p>
+    <button onclick="popfunc()">Pop</button>
+    <button onclick="shiftfunc()">Shift</button><br><br>
+
+    <!-- Splice -->
+    <p>Splice Books</p>
+    <input type="number" id="spliceadd" placeholder="Index">
+    <input type="number" id="spliceremove" placeholder="Remove">
+    <input type="text" id="splicereplace" placeholder="Replace">
+    <button onclick="splicefunc()">Splice</button><br><br>
+
+    <!-- Sorting -->
+    <p>Sort Books</p>
+    <button onclick="sortBooks()">Sort Books</button><br><br>
+
+    <!-- Array Functions -->
+    <p>More Array Operations</p>
+    <button onclick="mergeArrays()">Merge Arrays (concat)</button>
+    <button onclick="copyWithinFunc()">CopyWithin</button>
+    <button onclick="nestedArray()">Nested Array</button>
+    <button onclick="sliceBooks()">Slice Books</button><br><br>
+
+    <button onclick="showString()">Show as String (toString / join)</button>
+    <button onclick="showLength()">Total Books (length)</button>
+    <button onclick="updateBook()">Update Book by Index</button>
+    <button onclick="displayWithForEach()">Display with forEach</button>
+
+    <div id="resultarray"></div>
+
+
+
+    <h2>School Result Analyzer</h2>
+
+    <button onclick="Results()">Results</button>
+
+    <div id="output"></div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
